@@ -1,0 +1,38 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables and secrets
+.env
+.env.local
+.env.*
+!.env.example
+
+# Logs and runtime data
+logs/
+*.log
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+/data/chroma/
+/data/*.db
+/data/**/*.db
+/data/**/*.sqlite
+/data/**/*.sqlite3
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

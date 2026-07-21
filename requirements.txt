@@ -1,0 +1,14 @@
+# ── Core ────────────────────────────────────────────────────────────────────
+discord.py>=2.3.2
+python-dotenv>=1.0.0
+aiosqlite>=0.19.0
+
+# ── AI APIs ──────────────────────────────────────────────────────────────────
+anthropic>=0.34.0           # Claude API (recomendado)
+openai>=1.40.0              # OpenAI como alternativa (opcional)
+
+# ── Memoria semántica ─────────────────────────────────────────────────────────
+chromadb>=0.5.0             # Vector DB para memoria semántica
+
+# ── Utilidades ────────────────────────────────────────────────────────────────
+aiohttp>=3.9.0              # HTTP async (usado por discord.py)
